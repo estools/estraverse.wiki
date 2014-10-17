@@ -1,4 +1,4 @@
-Call `estraverse.traverse` with an object that has the following methods:
+Call `estraverse.traverse` or `estraverse.replace` with an object that has the following methods:
 
  * `enter` - Called when entering a node
  * `leave` - Called when leaving a node
@@ -17,5 +17,11 @@ The `leave` function can also control the traversal by returning
 the following values:
 
  * `estraverse.VisitorOption.Break` / `this.break()` - Ends it all
+
+***
+
+In `estraverse.replace` you can also return one of:
+
+ * new node to replace old one with
 
  * `estraverse.VisitorOptions.Remove` / `this.remove()` - Removes current node from parent array or replaces with `null` if not element of array.
