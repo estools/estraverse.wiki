@@ -24,4 +24,4 @@ In `estraverse.replace` you can also return one of:
 
  * new node to replace old one with
 
- * `estraverse.VisitorOptions.Remove` / `this.remove()` - Removes current node from parent array or replaces with `null` if not element of array.
+ * `estraverse.VisitorOption.Remove` / `this.remove()` - Removes current node from parent array or replaces with `null` if not element of array.
